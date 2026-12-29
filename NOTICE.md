@@ -171,7 +171,7 @@ the same removal route applies and we will unlink it.
 ## Competition data
 
 The technique frequency statistics in `competition-stats/` are aggregated from the
-**International Judo Federation's** public API at data.ijf.org. The
+**International Judo Federation's** published results at data.ijf.org. The
 underlying competition records remain the IJF's property; what is committed
 here is aggregate counts (how often a technique scored, by category and
 year), not the records themselves. Contests are linked back to
