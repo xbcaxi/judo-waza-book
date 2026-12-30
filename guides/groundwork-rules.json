@@ -1,0 +1,111 @@
+{
+  "category": "rules",
+  "title": {
+    "en": "Groundwork: holds, submissions and matte"
+  },
+  "summary": {
+    "en": "When you can go to the ground, what makes a hold count, how a submission is given, and when the referee stops groundwork. A summary of the IJF rules; your federation's current rulebook is always the authority."
+  },
+  "source": {
+    "sourceId": "ijf-sor-2026",
+    "articles": [
+      "5",
+      "7",
+      "10",
+      "11",
+      "12",
+      "14",
+      "17",
+      "18.1.2",
+      "18.2.2",
+      "20"
+    ]
+  },
+  "sections": [
+    {
+      "prose": {
+        "en": "Groundwork (ne-waza) starts from an attack and lasts while somebody is making progress. This page follows the international (IJF) rules for 2026. National and club events can differ, and your federation's current rulebook is the authority there."
+      }
+    },
+    {
+      "heading": {
+        "en": "When it counts as groundwork"
+      },
+      "prose": {
+        "en": "Both judoka are in groundwork when each has two knees on the mat, and so is a judoka lying on their stomach. If you are on your knees and your opponent is standing with a grip, the standing rules still apply: you can be thrown for a score, and grabbing their legs to stop it draws a shido. If your elbows and knees are all on the mat, your opponent can turn you over into groundwork but cannot score with a throw."
+      }
+    },
+    {
+      "heading": {
+        "en": "Going to the ground"
+      },
+      "prose": {
+        "en": "You can go into groundwork from a real attack or counter-attack, or when your opponent falls or loses their balance. The change has to be continuous, and the referee calls matte if it stops. Pulling your opponent down without an attack draws a shido unless they use the chance to attack on the ground."
+      }
+    },
+    {
+      "heading": {
+        "en": "What makes a hold count"
+      },
+      "prose": {
+        "en": "Your opponent's whole back or upper back is on the mat, and you control them from the side, from behind or from on top, with your upper body pressing on theirs. They must not have your leg or body trapped with their legs. You must control at least one arm: a hold round the head and neck alone is stopped."
+      }
+    },
+    {
+      "heading": {
+        "en": "The hold-down clock"
+      },
+      "prose": {
+        "en": "A hold scores yuko at 5 seconds, waza-ari at 10 and ippon at 20. Changing from one hold to another without losing control keeps the same clock running. A bridge that lifts the back off the mat does not stop the clock if the judoka holding keeps control. The clock stops when the referee calls toketa."
+      }
+    },
+    {
+      "heading": {
+        "en": "Submitting"
+      },
+      "prose": {
+        "en": "To submit, tap two or more times with your hand or foot, or say maitta. Your opponent wins by ippon. A judoka who loses consciousness in a hold, strangle or armlock also loses by ippon. In cadet events, a judoka who loses consciousness in a strangle cannot carry on in the event, but one who submits first can."
+      }
+    },
+    {
+      "heading": {
+        "en": "What is not allowed"
+      },
+      "prose": {
+        "en": "Strangling with the belt, the bottom of the jacket or only the fingers draws a shido. So does squeezing the head with the legs with no arm inside, and stretching out your opponent's leg. Pressure on the neck or spine is hansoku-make."
+      }
+    },
+    {
+      "heading": {
+        "en": "At the edge of the mat"
+      },
+      "prose": {
+        "en": "Groundwork that starts inside the contest area can carry on outside it while there is progress. A hold, strangle or armlock applied straight after a throw that lands just outside, no more than two metres from the edge, is valid too."
+      }
+    },
+    {
+      "heading": {
+        "en": "When the referee stops it"
+      },
+      "prose": {
+        "en": "The referee calls matte when neither judoka is making progress, when there is danger, or when a judoka stands up and lifts an opponent whose legs are round them clear of the mat. Matte is not called to give a rest to a judoka who has just escaped."
+      }
+    },
+    {
+      "heading": {
+        "en": "Standing up again"
+      },
+      "prose": {
+        "en": "You can go from the ground back to standing if it is not dangerous for either judoka. Once both are standing, the contest carries on from there."
+      }
+    },
+    {
+      "heading": {
+        "en": "Hold still"
+      },
+      "prose": {
+        "en": "Sonomama means both judoka keep their position and grips exactly as they are. It is used only in groundwork. Yoshi restarts the contest from the same position."
+      }
+    }
+  ]
+}

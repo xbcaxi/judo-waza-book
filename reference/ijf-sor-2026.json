@@ -20,6 +20,13 @@
       }
     },
     {
+      "article": "5",
+      "titleEn": "Location (Valid Areas)",
+      "note": {
+        "en": "The contest area, and when an action that starts inside it stays valid up to two metres outside."
+      }
+    },
+    {
       "article": "6",
       "titleEn": "Duration of the Contest",
       "note": {
@@ -45,6 +52,27 @@
       "titleEn": "Start of the Contest",
       "note": {
         "en": "Where the referee and the athletes stand, the bow, which is not compulsory, and the rule that athletes do not shake hands before the start."
+      }
+    },
+    {
+      "article": "10",
+      "titleEn": "Transition from Tachi-waza into Ne-waza and from Ne-waza into Tachi-waza",
+      "note": {
+        "en": "Which positions are standing and which are groundwork, how groundwork can be started, and when the judoka can stand up again."
+      }
+    },
+    {
+      "article": "11",
+      "titleEn": "Application of Mate",
+      "note": {
+        "en": "When the referee stops the contest and when he does not."
+      }
+    },
+    {
+      "article": "12",
+      "titleEn": "Sono-mama",
+      "note": {
+        "en": "Holding both athletes still in groundwork, and restarting with yoshi."
       }
     },
     {
@@ -76,6 +104,13 @@
       }
     },
     {
+      "article": "18",
+      "titleEn": "Prohibited Acts and Penalties",
+      "note": {
+        "en": "The two kinds of penalty, and that shido decide a contest only by reaching hansoku-make."
+      }
+    },
+    {
       "article": "18.1",
       "titleEn": "Shido (Slight Infringements Group)",
       "note": {
@@ -97,10 +132,24 @@
       }
     },
     {
+      "article": "18.1.3",
+      "titleEn": "Shido for Untidy Attire or Hair",
+      "note": {
+        "en": "Fixing a loose judogi quickly, and one retying of the hair in each contest."
+      }
+    },
+    {
       "article": "18.1.4",
       "titleEn": "Penalties (Shido) in Cadet Competitions",
       "note": {
         "en": "Throwing or defending with the head, and reverse seoi-nage, in cadet events only."
+      }
+    },
+    {
+      "article": "18.1.5",
+      "titleEn": "Wasting Time",
+      "note": {
+        "en": "A warning first, then a shido each time."
       }
     },
     {
@@ -115,6 +164,20 @@
       "titleEn": "Hansoku-make for Acts against the Spirit of Judo",
       "note": {
         "en": "The techniques given a direct hansoku-make by name, the sankaku restrictions, and lifting an opponent off the mat to force them back down."
+      }
+    },
+    {
+      "article": "18.3.1",
+      "titleEn": "Double hansoku-make (Indirect)",
+      "note": {
+        "en": "Both athletes lose where each reaches three shido."
+      }
+    },
+    {
+      "article": "20",
+      "titleEn": "Injury, Illness or Accident",
+      "note": {
+        "en": "The doctor, and the cadet rule on loss of consciousness during a strangle."
       }
     }
   ],
