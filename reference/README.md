@@ -59,9 +59,10 @@ cycle, and technique entries written under an older rulebook went on asserting a
 hansoku-make for the leg grabs when this edition gives a shido. Rules recorded
 without their edition do not announce that they have gone stale.
 
-`landingPage` is null: the edition was read from the IJF's published explanatory
-guide PDF and the canonical URL has not been confirmed. Filling it in is a
-useful small pull request.
+`landingPage` is the IJF's documents page, which links the current file. The
+file's own address changes with each upload, so the record names the file it was
+read from instead. The articles cited here were read again on 2026-12-30
+against the file uploaded in July 2026.
 
 ## judo-sequences-2026.json
 
