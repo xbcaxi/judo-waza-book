@@ -1,0 +1,172 @@
+{
+  "category": "essentials",
+  "title": {
+    "en": "Camp kit list"
+  },
+  "summary": {
+    "en": "What to pack for a judo camp with nights away: judogi, running and outdoor clothes, washing things, medication, and the papers for a camp abroad."
+  },
+  "sections": [
+    {
+      "prose": {
+        "en": "This is a general list for a camp that mixes judo with running and outdoor sessions. The organiser's own list comes first where the two differ. Put your name on everything, the judogi and belt included."
+      }
+    },
+    {
+      "heading": {
+        "en": "Judo"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "At least two judogi, so one can dry while you wear the other."
+          },
+          "guides": [
+            "bowing-and-the-judogi"
+          ]
+        },
+        {
+          "text": {
+            "en": "Your belt."
+          },
+          "guides": [
+            "tying-your-belt"
+          ]
+        },
+        {
+          "text": {
+            "en": "Zori or other footwear for walking to the edge of the mat."
+          }
+        },
+        {
+          "text": {
+            "en": "Tape and a small first aid kit."
+          }
+        },
+        {
+          "text": {
+            "en": "A water bottle."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Running and outdoors"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Running trainers."
+          }
+        },
+        {
+          "text": {
+            "en": "Running clothes."
+          }
+        },
+        {
+          "text": {
+            "en": "Clothes and shoes for outdoor sessions."
+          }
+        },
+        {
+          "text": {
+            "en": "A waterproof jacket."
+          }
+        },
+        {
+          "text": {
+            "en": "A fleece."
+          }
+        },
+        {
+          "text": {
+            "en": "A hat and gloves."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Clothes"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "T-shirts."
+          }
+        },
+        {
+          "text": {
+            "en": "Shorts and leggings."
+          }
+        },
+        {
+          "text": {
+            "en": "Underwear and socks for every day, with a spare set."
+          }
+        },
+        {
+          "text": {
+            "en": "Something to sleep in."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Personal"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Toiletries."
+          }
+        },
+        {
+          "text": {
+            "en": "A towel."
+          }
+        },
+        {
+          "text": {
+            "en": "Any medication you need, labelled with your name. If you are under 18, a parent or guardian tells the camp leader about it before you travel."
+          }
+        },
+        {
+          "text": {
+            "en": "A phone charger."
+          }
+        },
+        {
+          "text": {
+            "en": "Money for snacks."
+          }
+        },
+        {
+          "text": {
+            "en": "A bin bag for dirty washing."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "For a camp abroad"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Your passport. Check the expiry date well before you go, against the entry rules of the country you are visiting."
+          }
+        },
+        {
+          "text": {
+            "en": "If you are under 18 and travelling without your parents, a signed letter of consent. Ask the organiser what it has to say and who has to sign it."
+          }
+        }
+      ]
+    }
+  ]
+}
