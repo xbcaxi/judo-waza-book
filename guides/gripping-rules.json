@@ -1,0 +1,96 @@
+{
+  "category": "rules",
+  "title": {
+    "en": "Gripping: what the rules allow"
+  },
+  "summary": {
+    "en": "Which grips are allowed in contest, how long you can hold one, how to break one legally, and what draws a shido. A summary of the IJF rules; your federation's current rulebook is always the authority."
+  },
+  "source": {
+    "sourceId": "ijf-sor-2026",
+    "articles": [
+      "10",
+      "18.1.1",
+      "18.1.2"
+    ]
+  },
+  "sections": [
+    {
+      "prose": {
+        "en": "Almost every grip on the jacket is allowed if you use it to attack. Most gripping penalties are for using a grip to stop the contest, or for touching the leg. It follows the international (IJF) rules for 2026. National and club events can differ, and your federation's current rulebook is the authority there."
+      }
+    },
+    {
+      "heading": {
+        "en": "The normal grip"
+      },
+      "prose": {
+        "en": "Your left hand holds the right side of your opponent's judogi and your right hand holds the left side, both above the belt. The hand can be on the sleeve, collar, chest, top of the shoulder or back."
+      }
+    },
+    {
+      "heading": {
+        "en": "Other grips"
+      },
+      "prose": {
+        "en": "Collar and lapel, one-sided, cross, belt, pocket and pistol grips are allowed while you are looking to attack, and the referee gives you time to prepare the throw. The rules do not put a number of seconds on that time. The same grip draws a shido when it is held to block, to defend or to force your opponent to stay bent over."
+      }
+    },
+    {
+      "heading": {
+        "en": "The 45 seconds"
+      },
+      "prose": {
+        "en": "Once both judoka have conventional grips and the exchange is progressing, 45 seconds without an attack draws a shido. Refusing to take a grip, or trying not to be gripped, is penalised as well."
+      }
+    },
+    {
+      "heading": {
+        "en": "Below the belt"
+      },
+      "prose": {
+        "en": "You can grip under the belt as far down as the top of the inner thigh, if you use the grip to attack. Below that line, standing, a hand or arm that grabs, hooks, blocks or pushes the leg draws a shido, and so does holding the trousers. Holding the leg is allowed once both judoka are clearly in groundwork and the standing action has stopped."
+      }
+    },
+    {
+      "heading": {
+        "en": "Breaking a grip"
+      },
+      "prose": {
+        "en": "One hand can break a grip even if it leaves you with no grip of your own. If you use two hands, you must still have at least one grip afterwards. Hitting the arm, kicking the hand, using the knee or leg, or bending the fingers back to break a grip draws a shido."
+      }
+    },
+    {
+      "heading": {
+        "en": "Blocking the grip"
+      },
+      "prose": {
+        "en": "Covering your own lapel, blocking your opponent's hand, or keeping your fingers locked with theirs to prevent action draws a shido. So does holding the wrist or hand only to avoid being gripped."
+      }
+    },
+    {
+      "heading": {
+        "en": "Sleeves, belt and jacket"
+      },
+      "prose": {
+        "en": "Gripping inside the sleeve is allowed. Holding the end of the sleeve to defend, or twisting it up in your fist, draws a shido. Standing, gripping inside the bottom of the trouser leg does too. The belt or jacket must not be wrapped right round any part of your opponent's body."
+      }
+    },
+    {
+      "heading": {
+        "en": "Bear hugs"
+      },
+      "prose": {
+        "en": "You can put your arms round your opponent if your hands are not clasped together. Clasped hands draw a shido unless you already had a stable grip, or you are coming up from groundwork."
+      }
+    },
+    {
+      "heading": {
+        "en": "Ducking and hooking"
+      },
+      "prose": {
+        "en": "Ducking under your opponent's arm, or hooking a leg between theirs, is allowed only with an immediate attack."
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "category": "rules",
+  "title": {
+    "en": "Penalties: shido and hansoku-make"
+  },
+  "summary": {
+    "en": "What draws a shido, what loses the contest at once, and when a disqualified judoka can carry on in the event. A summary of the IJF rules; your federation's current rulebook is always the authority."
+  },
+  "source": {
+    "sourceId": "ijf-sor-2026",
+    "articles": [
+      "14",
+      "18",
+      "18.1",
+      "18.1.1",
+      "18.1.2",
+      "18.1.3",
+      "18.1.4",
+      "18.1.5",
+      "18.2.1",
+      "18.2.2",
+      "18.3.1"
+    ]
+  },
+  "sections": [
+    {
+      "prose": {
+        "en": "There are two penalties. Shido is for smaller infringements, and hansoku-make loses the contest. It follows the international (IJF) rules for 2026. National and club events can differ, and your federation's current rulebook is the authority there."
+      }
+    },
+    {
+      "heading": {
+        "en": "How shido add up"
+      },
+      "prose": {
+        "en": "The first two shido are warnings. The third becomes hansoku-make and your opponent wins by ippon. A shido never gives your opponent a score. If both judoka reach three shido together, both lose that contest."
+      }
+    },
+    {
+      "heading": {
+        "en": "Not attacking"
+      },
+      "prose": {
+        "en": "A shido is given for staying defensive, for 45 seconds without an attack once conventional grips are taken, and for a false attack, which is one made with no intention of throwing. Pulling your opponent to the ground without a real attack draws one too, unless they carry on into groundwork themselves."
+      }
+    },
+    {
+      "heading": {
+        "en": "Leaving the area"
+      },
+      "prose": {
+        "en": "Stepping out of the contest area without an attack in progress draws a shido. Standing, you are still inside while either judoka has a foot in the contest area."
+      }
+    },
+    {
+      "heading": {
+        "en": "Hands, legs and face"
+      },
+      "prose": {
+        "en": "Standing leg grabs and defensive or blocking grips draw a shido. So does putting a hand, arm, foot or leg on your opponent's face, putting a foot in their belt or lapel, or taking a judogi in the mouth. The gripping rules have a page of their own."
+      }
+    },
+    {
+      "heading": {
+        "en": "Armlocks and strangles"
+      },
+      "prose": {
+        "en": "Applying an armlock or strangle while standing draws a shido, or hansoku-make where the risk of injury is higher and your opponent has no way out. On the ground, a shido is given for strangling with the belt, the bottom of the jacket or only the fingers, and for stretching your opponent's leg out during a hold, strangle or armlock."
+      }
+    },
+    {
+      "heading": {
+        "en": "Judogi, hair and time"
+      },
+      "prose": {
+        "en": "If your judogi or belt comes loose, fix it quickly. Untying your trousers or belt without permission draws a shido. You can retie your hair once in a contest, and after that it is a shido. Slowness in getting up, returning to your place or tidying your judogi brings a warning first and a shido each time after that."
+      }
+    },
+    {
+      "heading": {
+        "en": "Dangerous techniques"
+      },
+      "prose": {
+        "en": "Diving head first towards the mat while throwing is hansoku-make at once, whether or not the throw works. A judoka disqualified for this can carry on in the event where its format allows."
+      }
+    },
+    {
+      "heading": {
+        "en": "Acts against the spirit of judo"
+      },
+      "prose": {
+        "en": "These are hansoku-make at once, and the judoka takes no further part in the event. They include kawazu-gake, kani-basami, do-jime and ashi-garami; anything that endangers the neck or spine; reaping the standing leg from the inside when you are behind your opponent; falling back on purpose with your opponent on your back; and lifting an opponent off the mat to drive them back down without a judo technique. Wearing anything hard or metallic, ignoring the referee, and insulting words or gestures are on the same list."
+      }
+    },
+    {
+      "heading": {
+        "en": "When a penalty and a score come together"
+      },
+      "prose": {
+        "en": "If you commit a small infringement and your opponent throws you, their score counts. Where the score is a waza-ari or yuko and the contest goes on, you are given the shido as well."
+      }
+    },
+    {
+      "heading": {
+        "en": "Cadets"
+      },
+      "prose": {
+        "en": "Two further rules apply in cadet (under-18) events. Using the head to throw or to defend draws a shido. Reverse seoi-nage scores nothing and draws a shido."
+      }
+    }
+  ]
+}
