@@ -4,9 +4,9 @@
   "publisherEn": "International Judo Federation (IJF)",
   "edition": "2026",
   "effectiveFrom": "2026-01-01",
-  "landingPage": null,
-  "readOn": "2026-09-03",
-  "readFrom": "Explanatory_Guide_Judo_Referee-2026.pdf, the IJF's published explanatory guide carrying section D1.1 and Articles 1 to 21 of the refereeing rules",
+  "landingPage": "https://www.ijf.org/ijf/documents/6",
+  "readOn": "2026-12-30",
+  "readFrom": "IJF_SOR_Refereeing_Rules_Versi-1784287698.pdf, the refereeing rules linked from the IJF's documents page, uploaded in July 2026. First read on 2026-09-03 from the IJF's explanatory guide for 2026, Explanatory_Guide_Judo_Referee-2026.pdf",
   "rights": "Copyright in the rulebook is the International Judo Federation's. Nothing from it is transcribed here. Every technique that cites it carries a paraphrase written for this book and the article number the paraphrase came from, so a reader can check the claim against the IJF's own copy.",
   "note": {
     "en": "The refereeing rules change with the Olympic cycle, and a rule written down without its edition goes wrong quietly. Techniques cite this record by sourceId and article number rather than repeating the rulebook's name, so the next edition is one file to replace."
@@ -58,7 +58,7 @@
       "article": "14",
       "titleEn": "Ippon",
       "note": {
-        "en": "The four criteria for ippon, and the rule that a voluntary bridge after being thrown scores ippon against the judoka who bridges."
+        "en": "The four criteria for ippon, and the rule that a voluntary bridge after being thrown scores ippon against the judoka who bridges. On the ground, ippon is given for a twenty-second hold, for loss of consciousness, and for submission: two or more taps with the hand or foot, or saying maitta."
       }
     },
     {
@@ -120,7 +120,7 @@
   ],
   "osaekomiScoring": {
     "article": "7",
-    "readOn": "2026-09-05",
+    "readOn": "2026-12-30",
     "marks": [
       {
         "seconds": 5,
