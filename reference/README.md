@@ -64,6 +64,12 @@ file's own address changes with each upload, so the record names the file it was
 read from instead. The articles cited here were read again on 2026-12-30
 against the file uploaded in July 2026.
 
+`contestRules` holds what a contest clock applies, as lists: the contest time,
+the three scores, golden score, each act that draws a shido or a direct
+hansoku-make, and the two wins by default. Every line is a paraphrase with its
+article, and the acts carry the point numbers the articles give them. It sits
+beside `osaekomiScoring`, the hold-down marks. The validator checks both.
+
 ## judo-sequences-2026.json
 
 The project owner's catalogue of which technique follows, answers or continues
