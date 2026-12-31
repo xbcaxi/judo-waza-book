@@ -1105,6 +1105,34 @@ for (const entry of await loadDir('reference')) {
   }
 }
 
+/* The contest rules are lists a clock applies, so each is held to what a clock
+ * relies on: every article cited is described on the record, ids are unique
+ * within their list, the hold-down marks name scores the list has, and golden
+ * score ends a hold at the first of those marks. */
+for (const entry of await loadDir('reference')) {
+  const rules = entry.data.contestRules;
+  if (!rules) continue;
+  const where = `reference/${entry.name}: contestRules`;
+  const described = new Set((entry.data.articlesCited ?? []).map((cited) => cited.article));
+  const reasons = (rules.shido?.groups ?? []).flatMap((group) => group.reasons ?? []);
+  const direct = rules.hansokuMake?.reasons ?? [];
+  const scores = rules.scores ?? [];
+  const cited = [rules.duration, ...scores, rules.goldenScore, rules.shido, rules.hansokuMake, ...reasons, ...direct, ...(rules.withdrawal ?? [])];
+  for (const item of cited) {
+    if (!item?.article || !described.has(item.article)) problems.push(`${where} cites article "${item?.article}", which articlesCited does not describe`);
+  }
+  for (const [name, list] of [['shido', reasons], ['hansokuMake', direct]]) {
+    if (list.length === 0) problems.push(`${where}.${name} lists no reasons`);
+    if (new Set(list.map((reason) => reason.id)).size !== list.length) problems.push(`${where}.${name} repeats an id`);
+    if (list.some((reason) => !reason.label?.en)) problems.push(`${where}.${name} has a reason with no label`);
+  }
+  if (direct.some((reason) => typeof reason.canContinue !== 'boolean')) problems.push(`${where}.hansokuMake must say of each reason whether the judoka can continue in the event`);
+  if (!(rules.duration?.seconds > 0) || !(rules.shido?.limit > 1)) problems.push(`${where} needs a duration in seconds and a shido limit`);
+  const marks = entry.data.osaekomiScoring?.marks ?? [];
+  if (marks.some((mark) => !scores.some((score) => score.score === mark.score))) problems.push(`${where}.scores lacks a score that osaekomiScoring gives`);
+  if (rules.goldenScore?.holdEndsContestAt !== marks[0]?.seconds) problems.push(`${where}.goldenScore.holdEndsContestAt must be the first osaekomiScoring mark`);
+}
+
 /* A technique's `contest` cites the rulebook it came from by the `sourceId` of
  * a record in reference/, not by name, so that the edition is pinned and a new
  * cycle is one file to replace. A citation pointing at nothing is worse than no

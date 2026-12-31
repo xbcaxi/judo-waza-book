@@ -97,6 +97,13 @@
       }
     },
     {
+      "article": "16",
+      "titleEn": "Waza-ari-awasete-ippon",
+      "note": {
+        "en": "A second waza-ari in the contest makes ippon."
+      }
+    },
+    {
       "article": "17",
       "titleEn": "Osaekomi-waza",
       "note": {
@@ -153,6 +160,13 @@
       }
     },
     {
+      "article": "18.2",
+      "titleEn": "Hansoku-make (Grave Infringements Group)",
+      "note": {
+        "en": "Hansoku-make comes from a third shido or directly, and either way the opponent wins by ippon."
+      }
+    },
+    {
       "article": "18.2.1",
       "titleEn": "Hansoku-make for Dangerous Techniques",
       "note": {
@@ -171,6 +185,20 @@
       "titleEn": "Double hansoku-make (Indirect)",
       "note": {
         "en": "Both athletes lose where each reaches three shido."
+      }
+    },
+    {
+      "article": "18.3.2",
+      "titleEn": "Double hansoku-make (Direct)",
+      "note": {
+        "en": "A direct hansoku-make given to both athletes, whose consequences the event's commission decides."
+      }
+    },
+    {
+      "article": "19",
+      "titleEn": "Default and Withdrawal",
+      "note": {
+        "en": "Fusen-gachi, for an opponent who does not appear, and kiken-gachi, for one who withdraws during the contest."
       }
     },
     {
@@ -200,6 +228,663 @@
     ],
     "note": {
       "en": "The seconds after Osaekomi is called at which each score is reached, as Article 7 states them and Article 15 repeats them. Structured so that a hold-down page, the glossary and a clock read one list rather than each restating it."
+    }
+  },
+  "contestRules": {
+    "readOn": "2026-12-31",
+    "duration": {
+      "article": "6",
+      "seconds": 240,
+      "events": [
+        "senior",
+        "junior",
+        "cadet"
+      ],
+      "note": {
+        "en": "Four minutes of real contest time in IJF events for seniors, juniors and cadets. The rules of the competition set the time for any other event."
+      }
+    },
+    "scores": [
+      {
+        "score": "ippon",
+        "article": "14",
+        "board": 100,
+        "when": {
+          "en": "A throw on the back with speed, force and control to the end of the landing; a hold of twenty seconds; a submission; or loss of consciousness in a hold, strangle or armlock."
+        }
+      },
+      {
+        "score": "waza-ari",
+        "article": "15",
+        "board": 10,
+        "toMakeIppon": 2,
+        "makesIpponArticle": "16",
+        "when": {
+          "en": "A throw that lands past ninety degrees of the shoulder axis but not on the back, or misses part of the ippon criteria; or a hold of ten to nineteen seconds."
+        }
+      },
+      {
+        "score": "yuko",
+        "article": "15",
+        "board": 1,
+        "when": {
+          "en": "A throw that lands on the side at ninety degrees or further forward, on the upper back, on the side across the shoulder and one elbow or hand, on the buttocks or on the neck; or a hold of five to nine seconds. Yuko never add up to a waza-ari."
+        }
+      }
+    ],
+    "goldenScore": {
+      "article": "13",
+      "holdEndsContestAt": 5,
+      "note": {
+        "en": "Follows when the scores are level at time, whatever the shido. There is no time limit, scores and shido carry over, and the first score or hansoku-make ends it."
+      }
+    },
+    "shido": {
+      "article": "18.1",
+      "limit": 3,
+      "groups": [
+        {
+          "id": "combativity",
+          "title": {
+            "en": "Lack of combativity"
+          },
+          "reasons": [
+            {
+              "id": "defensive-posture",
+              "article": "18.1.1",
+              "points": [
+                "1"
+              ],
+              "label": {
+                "en": "Defensive posture or attitude"
+              }
+            },
+            {
+              "id": "false-attack",
+              "article": "18.1.1",
+              "points": [
+                "2"
+              ],
+              "label": {
+                "en": "False attack"
+              }
+            },
+            {
+              "id": "pulling-down",
+              "article": "18.1.1",
+              "points": [
+                "3"
+              ],
+              "label": {
+                "en": "Pulling down into groundwork without an attack"
+              }
+            },
+            {
+              "id": "no-attack",
+              "article": "18.1.1",
+              "points": [
+                "4"
+              ],
+              "label": {
+                "en": "No attack within 45 seconds of taking a grip"
+              }
+            },
+            {
+              "id": "leaving-the-area",
+              "article": "18.1.1",
+              "points": [
+                "5"
+              ],
+              "label": {
+                "en": "Leaving the contest area on purpose"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gripping",
+          "title": {
+            "en": "Gripping"
+          },
+          "reasons": [
+            {
+              "id": "avoiding-a-grip",
+              "article": "18.1.2",
+              "points": [
+                "7"
+              ],
+              "label": {
+                "en": "Avoiding a grip to prevent action"
+              }
+            },
+            {
+              "id": "blocking-grip",
+              "article": "18.1.2",
+              "points": [
+                "7",
+                "8"
+              ],
+              "label": {
+                "en": "A grip used to block or defend"
+              }
+            },
+            {
+              "id": "ducking-under",
+              "article": "18.1.2",
+              "points": [
+                "9"
+              ],
+              "label": {
+                "en": "Ducking under the arm without an attack"
+              }
+            },
+            {
+              "id": "sleeve-ends",
+              "article": "18.1.2",
+              "points": [
+                "11"
+              ],
+              "label": {
+                "en": "Holding the sleeve ends to defend, or screwing them up"
+              }
+            },
+            {
+              "id": "fingers-or-wrists",
+              "article": "18.1.2",
+              "points": [
+                "12"
+              ],
+              "label": {
+                "en": "Interlocking fingers, or holding the wrists or hands, to block"
+              }
+            },
+            {
+              "id": "inside-the-trouser-leg",
+              "article": "18.1.2",
+              "points": [
+                "13"
+              ],
+              "label": {
+                "en": "Gripping inside the trouser leg while standing"
+              }
+            },
+            {
+              "id": "bending-fingers",
+              "article": "18.1.2",
+              "points": [
+                "14"
+              ],
+              "label": {
+                "en": "Bending the fingers back to break a grip"
+              }
+            },
+            {
+              "id": "two-hand-break",
+              "article": "18.1.2",
+              "points": [
+                "15"
+              ],
+              "label": {
+                "en": "Breaking a grip with two hands and keeping none"
+              }
+            },
+            {
+              "id": "breaking-with-the-leg",
+              "article": "18.1.2",
+              "points": [
+                "16"
+              ],
+              "label": {
+                "en": "Breaking a grip with the knee or leg"
+              }
+            },
+            {
+              "id": "covering-the-lapel",
+              "article": "18.1.2",
+              "points": [
+                "17"
+              ],
+              "label": {
+                "en": "Covering the lapel to prevent a grip"
+              }
+            },
+            {
+              "id": "blocking-the-hand",
+              "article": "18.1.2",
+              "points": [
+                "18"
+              ],
+              "label": {
+                "en": "Blocking the opponent's hand"
+              }
+            },
+            {
+              "id": "hitting-the-arm",
+              "article": "18.1.2",
+              "points": [
+                "28"
+              ],
+              "label": {
+                "en": "Hitting the arm to break or avoid a grip"
+              }
+            },
+            {
+              "id": "bear-hug",
+              "article": "18.1.2",
+              "points": [
+                "25"
+              ],
+              "label": {
+                "en": "Bear hug with the hands clasped and no grip taken first"
+              }
+            }
+          ]
+        },
+        {
+          "id": "legs-and-body",
+          "title": {
+            "en": "Legs, face and judogi"
+          },
+          "reasons": [
+            {
+              "id": "leg-grab",
+              "article": "18.1.2",
+              "points": [
+                "8",
+                "19"
+              ],
+              "label": {
+                "en": "Grabbing, pushing or blocking a leg or the trousers"
+              }
+            },
+            {
+              "id": "leg-hook",
+              "article": "18.1.2",
+              "points": [
+                "10",
+                "30"
+              ],
+              "label": {
+                "en": "Hooking or entangling a leg without an immediate attack"
+              }
+            },
+            {
+              "id": "kicking",
+              "article": "18.1.2",
+              "points": [
+                "27"
+              ],
+              "label": {
+                "en": "Kicking the opponent's hand, arm, leg or ankle without a technique"
+              }
+            },
+            {
+              "id": "face",
+              "article": "18.1.2",
+              "points": [
+                "6"
+              ],
+              "label": {
+                "en": "A hand, arm, foot or leg on the opponent's face"
+              }
+            },
+            {
+              "id": "encircling",
+              "article": "18.1.2",
+              "points": [
+                "20"
+              ],
+              "label": {
+                "en": "Wrapping the belt or jacket right round part of the opponent"
+              }
+            },
+            {
+              "id": "judogi-in-the-mouth",
+              "article": "18.1.2",
+              "points": [
+                "21"
+              ],
+              "label": {
+                "en": "Taking a judogi in the mouth"
+              }
+            },
+            {
+              "id": "foot-in-the-belt",
+              "article": "18.1.2",
+              "points": [
+                "22"
+              ],
+              "label": {
+                "en": "A foot or leg in the opponent's belt, collar or lapel"
+              }
+            }
+          ]
+        },
+        {
+          "id": "locks-and-strangles",
+          "title": {
+            "en": "Armlocks, strangles and holds"
+          },
+          "reasons": [
+            {
+              "id": "standing-lock-or-strangle",
+              "article": "18.1.2",
+              "points": [
+                "29"
+              ],
+              "label": {
+                "en": "Standing armlock or strangle, lower risk of injury"
+              }
+            },
+            {
+              "id": "standing-kata-sankaku",
+              "article": "18.1.2",
+              "points": [
+                "31"
+              ],
+              "label": {
+                "en": "Throwing from a standing kata-sankaku grip, lower risk of injury"
+              }
+            },
+            {
+              "id": "strangle-with-belt-or-fingers",
+              "article": "18.1.2",
+              "points": [
+                "23"
+              ],
+              "label": {
+                "en": "Strangling with the belt, the bottom of the jacket or only the fingers"
+              }
+            },
+            {
+              "id": "stretching-the-leg",
+              "article": "18.1.2",
+              "points": [
+                "24"
+              ],
+              "label": {
+                "en": "Overstretching the opponent's leg in groundwork"
+              }
+            },
+            {
+              "id": "legs-round-the-head",
+              "article": "18.1.2",
+              "points": [
+                "26"
+              ],
+              "label": {
+                "en": "Squeezing the head with the legs with no arm inside"
+              }
+            }
+          ]
+        },
+        {
+          "id": "attire-and-hair",
+          "title": {
+            "en": "Judogi and hair"
+          },
+          "reasons": [
+            {
+              "id": "judogi",
+              "article": "18.1.3",
+              "points": [
+                "32"
+              ],
+              "label": {
+                "en": "Judogi or belt not fixed quickly, disarranged on purpose or untied without permission"
+              }
+            },
+            {
+              "id": "hair",
+              "article": "18.1.3",
+              "points": [
+                "33"
+              ],
+              "label": {
+                "en": "Retying the hair a second time"
+              }
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "title": {
+            "en": "Wasting time"
+          },
+          "reasons": [
+            {
+              "id": "wasting-time",
+              "article": "18.1.5",
+              "points": [],
+              "label": {
+                "en": "Wasting time between matte and hajime, after a warning"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cadet",
+          "title": {
+            "en": "Cadet events only"
+          },
+          "reasons": [
+            {
+              "id": "head-to-throw",
+              "article": "18.1.4",
+              "points": [
+                "34"
+              ],
+              "label": {
+                "en": "Using the head to throw"
+              },
+              "cadetOnly": true
+            },
+            {
+              "id": "head-to-defend",
+              "article": "18.1.4",
+              "points": [
+                "35"
+              ],
+              "label": {
+                "en": "Using the head to defend"
+              },
+              "cadetOnly": true
+            },
+            {
+              "id": "reverse-seoi-nage",
+              "article": "18.1.4",
+              "points": [
+                "36"
+              ],
+              "label": {
+                "en": "Reverse seoi-nage, which also scores nothing"
+              },
+              "cadetOnly": true
+            }
+          ]
+        }
+      ]
+    },
+    "hansokuMake": {
+      "article": "18.2",
+      "reasons": [
+        {
+          "id": "head-diving",
+          "article": "18.2.1",
+          "points": [
+            "1"
+          ],
+          "label": {
+            "en": "Diving head first towards the mat while throwing"
+          },
+          "canContinue": true
+        },
+        {
+          "id": "kawazu-gake",
+          "article": "18.2.2",
+          "points": [
+            "1"
+          ],
+          "label": {
+            "en": "Kawazu-gake"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "kani-basami",
+          "article": "18.2.2",
+          "points": [
+            "2"
+          ],
+          "label": {
+            "en": "Kani-basami"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "do-jime",
+          "article": "18.2.2",
+          "points": [
+            "3"
+          ],
+          "label": {
+            "en": "Do-jime"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "ashi-garami",
+          "article": "18.2.2",
+          "points": [
+            "4"
+          ],
+          "label": {
+            "en": "Ashi-garami"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "standing-lock-or-strangle-high-risk",
+          "article": "18.2.2",
+          "points": [
+            "5"
+          ],
+          "label": {
+            "en": "Standing armlock or strangle, higher risk of injury and no way out"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "reaping-from-behind",
+          "article": "18.2.2",
+          "points": [
+            "6"
+          ],
+          "label": {
+            "en": "Reaping the opponent's standing leg from the inside, from behind"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "endangering-the-neck",
+          "article": "18.2.2",
+          "points": [
+            "7"
+          ],
+          "label": {
+            "en": "Endangering the opponent, above all the neck or spine, including the forbidden sankaku forms"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "falling-back",
+          "article": "18.2.2",
+          "points": [
+            "8"
+          ],
+          "label": {
+            "en": "Falling back on purpose with the opponent on the back"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "lift-and-drive",
+          "article": "18.2.2",
+          "points": [
+            "9"
+          ],
+          "label": {
+            "en": "Lifting the opponent and driving them into the mat without a judo technique"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "disregarding-the-referee",
+          "article": "18.2.2",
+          "points": [
+            "10"
+          ],
+          "label": {
+            "en": "Disregarding the referee's instructions"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "derogatory-remarks",
+          "article": "18.2.2",
+          "points": [
+            "11"
+          ],
+          "label": {
+            "en": "Unnecessary calls, or insulting remarks or gestures"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "hard-object",
+          "article": "18.2.2",
+          "points": [
+            "12"
+          ],
+          "label": {
+            "en": "Wearing a hard or metallic object"
+          },
+          "canContinue": false
+        },
+        {
+          "id": "against-the-spirit",
+          "article": "18.2.2",
+          "points": [
+            "13"
+          ],
+          "label": {
+            "en": "Any other act against the spirit of judo"
+          },
+          "canContinue": false
+        }
+      ],
+      "note": {
+        "en": "A judoka disqualified by a third shido, or for diving head first, can carry on in the event where its format allows. One disqualified for an act against the spirit of judo cannot."
+      }
+    },
+    "withdrawal": [
+      {
+        "id": "fusen-gachi",
+        "article": "19",
+        "label": {
+          "en": "Fusen-gachi: the opponent did not appear"
+        }
+      },
+      {
+        "id": "kiken-gachi",
+        "article": "19",
+        "label": {
+          "en": "Kiken-gachi: the opponent withdrew during the contest"
+        }
+      }
+    ],
+    "note": {
+      "en": "The scores, penalties and endings of a contest as lists, each paraphrased with the article and the point number it was read from, so that a contest clock reads them rather than restating them. The points number the acts as the articles do."
     }
   }
 }
