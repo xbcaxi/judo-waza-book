@@ -873,6 +873,12 @@ First the organisation, once, in `organisations/<slug>.json`:
 }
 ```
 
+A federation can also have a page of links on the site, at
+`/organisations/<slug>/`. Add `links`, each with a `kind` from the schema and
+an `https` address on the federation's own pages. Add `linksRead`, the
+date, only once a person has opened every one. The safeguarding link is required. Do not add a person's
+name, number or email address.
+
 `kind` is `national-body`, `affiliate` or `club`, and `parent` chains them
 upward: an affiliate must name its national body (JudoScotland under the
 British Judo Association), a club may name its national body or its

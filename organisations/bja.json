@@ -23,5 +23,24 @@
     "bja-technical-3rd-dan",
     "bja-technical-4th-dan",
     "bja-technical-5th-dan"
-  ]
+  ],
+  "links": [
+    { "kind": "safeguarding", "url": "https://www.britishjudo.org.uk/safe-sport/safeguarding/" },
+    { "kind": "find-a-club", "url": "https://www.britishjudo.org.uk/get-started/find-a-club/" },
+    { "kind": "new-to-judo", "url": "https://www.britishjudo.org.uk/get-started/new-to-judo/" },
+    { "kind": "membership", "url": "https://www.britishjudo.org.uk/get-started/join-bja/" },
+    { "kind": "adaptive-judo", "url": "https://www.britishjudo.org.uk/get-started/take-part/adaptive-judo/" },
+    { "kind": "events", "url": "https://www.britishjudo.org.uk/compete/find-a-competition/" },
+    { "kind": "grading", "url": "https://www.britishjudo.org.uk/get-started/grading/" },
+    { "kind": "coaching", "url": "https://www.britishjudo.org.uk/roles-and-clubs/roles/coaches/" },
+    { "kind": "refereeing", "url": "https://www.britishjudo.org.uk/roles-and-clubs/roles/referees/" },
+    { "kind": "start-a-club", "url": "https://www.britishjudo.org.uk/roles-and-clubs/clubs/starting-a-club/" },
+    { "kind": "contact", "url": "https://www.britishjudo.org.uk/what-we-do/contact-us/" },
+    { "kind": "shop", "url": "https://shop.teamelite.uk/collections/british-judo-association/" },
+    { "kind": "facebook", "url": "https://www.facebook.com/britishjudo" },
+    { "kind": "instagram", "url": "https://www.instagram.com/britishjudo/" },
+    { "kind": "x", "url": "https://x.com/britishjudo" },
+    { "kind": "youtube", "url": "https://www.youtube.com/user/BritishJudo" }
+  ],
+  "linksRead": "2027-01-01"
 }

@@ -7,5 +7,15 @@
   "about": {
     "en": "The home-nation governing body for judo in Scotland, affiliated to the British Judo Association. Its Kai pathway for the youngest judoka is its own; the Kyu syllabus it publishes is its edition of the BJA family's grading, and both are transcribed in this reference."
   },
-  "schemes": ["judo-scotland-kai", "judo-scotland-kyu"]
+  "schemes": ["judo-scotland-kai", "judo-scotland-kyu"],
+  "links": [
+    { "kind": "safeguarding", "url": "https://www.judoscotland.com/safeguarding/" },
+    { "kind": "find-a-club", "url": "https://www.judoscotland.com/membership/judo-club-finder" },
+    { "kind": "membership", "url": "https://www.judoscotland.com/membership/become-a-member/" },
+    { "kind": "events", "url": "https://www.judoscotland.com/events/" },
+    { "kind": "refereeing", "url": "https://www.judoscotland.com/coaching-volunteering/become-a-volunteer/" },
+    { "kind": "start-a-club", "url": "https://www.judoscotland.com/clubs/starting-a-club/" },
+    { "kind": "contact", "url": "https://www.judoscotland.com/judoscotland-organisation-contacts/" }
+  ],
+  "linksRead": "2027-01-01"
 }
