@@ -49,6 +49,18 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "links": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/organisationLink"
+      }
+    },
+    "linksRead": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
     }
   },
   "required": [
@@ -73,6 +85,40 @@
         "minLength": 1
       },
       "description": "Text by BCP 47 language code; \"en\" required, other languages optional."
+    },
+    "organisationLink": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "safeguarding",
+            "find-a-club",
+            "new-to-judo",
+            "membership",
+            "adaptive-judo",
+            "events",
+            "grading",
+            "coaching",
+            "refereeing",
+            "start-a-club",
+            "contact",
+            "shop",
+            "facebook",
+            "instagram",
+            "x",
+            "youtube"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "kind",
+        "url"
+      ]
     }
   },
   "title": "organisation",

@@ -938,6 +938,22 @@ for (const o of organisations) {
       problems.push(`organisations/${o.name}: homepage is not a parseable url`);
     }
   }
+  /* The link page (/organisations/<id>/ on the site): secure addresses, one
+   * of each kind, and never without safeguarding. */
+  const links = o.data.links ?? [];
+  const kinds = links.map((link) => link.kind);
+  for (const kind of new Set(kinds.filter((kind, index) => kinds.indexOf(kind) !== index))) {
+    problems.push(`organisations/${o.name}: links has "${kind}" more than once`);
+  }
+  for (const { kind, url } of links) {
+    if (!/^https:\/\//.test(url)) problems.push(`organisations/${o.name}: the ${kind} link must be an https address`);
+  }
+  if (links.length > 0 && !kinds.includes('safeguarding')) {
+    problems.push(`organisations/${o.name}: a link page must carry the safeguarding link`);
+  }
+  if (links.length > 0 && !o.data.homepage) {
+    problems.push(`organisations/${o.name}: a link page needs "homepage"`);
+  }
   /* An organisation claims its schemes, and the claim is checked both ways:
    * the scheme must exist, and the scheme's own `organisation` string must
    * be this organisation's name - one name, spelled once. */
