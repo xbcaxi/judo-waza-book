@@ -1,0 +1,341 @@
+{
+  "category": "competition-day",
+  "title": {
+    "en": "Your first competition"
+  },
+  "summary": {
+    "en": "For a judoka entering a first competition, and the family going with them: choosing the event, what happens on the day, how a contest runs, and what to do if your own coach cannot be there."
+  },
+  "source": {
+    "sourceId": "ijf-sor-2026",
+    "articles": [
+      "6",
+      "9",
+      "11",
+      "13",
+      "14"
+    ]
+  },
+  "sections": [
+    {
+      "prose": {
+        "en": "Every event has its own information sheet, and every federation has its own rules on age, grade, weight, judogi and who may coach. They differ and they change, so this guide says what to find out and whom to ask. One section gives the main points of British Judo's rules. The contest section follows the international (IJF) refereeing rules, and a local event may use its own version."
+      }
+    },
+    {
+      "heading": {
+        "en": "Before you enter"
+      },
+      "prose": {
+        "en": "Ask your coach which event to enter, and whether you are ready for it. Many clubs pick an event for beginners and take a group."
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Read the event's information sheet: the ages and grades it accepts, the weight groups, the closing date and how to enter."
+          }
+        },
+        {
+          "text": {
+            "en": "Check whether you need a membership or licence, and that it will be in date on the day."
+          }
+        },
+        {
+          "text": {
+            "en": "Find out which judogi and belts the event asks for. You may need a white judogi, a blue one or both, and a contest belt instead of your own."
+          }
+        },
+        {
+          "text": {
+            "en": "Ask how long the contests are, and whether strangles and arm locks are allowed in your age group."
+          }
+        },
+        {
+          "text": {
+            "en": "Enter at the weight you are now. Do not lose weight for a first competition."
+          }
+        },
+        {
+          "text": {
+            "en": "Ask who will coach you on the day."
+          }
+        },
+        {
+          "text": {
+            "en": "Tell the organiser early about anything you need, such as a guide to the edge of the mat if you are visually impaired."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "At a British Judo event"
+      },
+      "prose": {
+        "en": "These points are from British Judo's amendments to the IJF contest rules, the version effective 6 July 2026. The event's entry form comes first where it says something different."
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "For most events, one white judogi is enough, with a white belt and a blue belt. Few events, the British Championships among them, require a white judogi and a blue one. The entry form says which."
+          }
+        },
+        {
+          "text": {
+            "en": "These are contest belts, worn instead of your own. Where you are both in white judogi, the judoka called first wears the white belt and the second wears the blue belt."
+          }
+        },
+        {
+          "text": {
+            "en": "Take your own belt too. Where an event requires both judogi, or the second judoka is in blue, you both wear the belt of your grade. At a Level 1 event you wear the white or blue belt whatever the judogi."
+          }
+        },
+        {
+          "text": {
+            "en": "A contest is four minutes for cadets, juniors and seniors, and three minutes for everyone else."
+          }
+        },
+        {
+          "text": {
+            "en": "Strangles and arm locks are not allowed in a category that is only for under-16s. Using one loses the contest."
+          }
+        },
+        {
+          "text": {
+            "en": "Some categories have extra limits for less experienced judoka: under-12s, school years 4 to 7 (P5 to S1 in Scotland), and under-16s up to yellow belt. They include no grip over the shoulder or behind the neck, no throws that start by dropping to the knees, and no sacrifice throws. Ask your coach to go through them with you."
+          }
+        },
+        {
+          "text": {
+            "en": "Those categories have no golden score, and nor do under-16 categories up to orange belt. A level contest is a draw in a pool, and the referee decides it in a knockout."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "In the weeks before"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Ask your coach to run a practice contest, with someone calling the referee's words."
+          },
+          "terms": [
+            "hajime",
+            "matte"
+          ],
+          "guides": [
+            "referee-commands-and-signals"
+          ]
+        },
+        {
+          "text": {
+            "en": "Practise the throw and the hold you already do best. A new technique can wait until after the event."
+          }
+        },
+        {
+          "text": {
+            "en": "Practise tapping, and stopping the moment your partner taps."
+          },
+          "terms": [
+            "maitta"
+          ]
+        },
+        {
+          "text": {
+            "en": "Practise tying your own belt."
+          },
+          "guides": [
+            "tying-your-belt"
+          ]
+        },
+        {
+          "text": {
+            "en": "Learn how a contest is won and what the scores are."
+          },
+          "guides": [
+            "competition-rules-basics"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "What to pack"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "The judogi and belts the event asks for, clean and dry, and your own belt."
+          },
+          "guides": [
+            "bowing-and-the-judogi"
+          ]
+        },
+        {
+          "text": {
+            "en": "Your licence or membership card, and the entry confirmation."
+          }
+        },
+        {
+          "text": {
+            "en": "Zori or other footwear for walking to the edge of the mat, and warm clothes for between contests."
+          }
+        },
+        {
+          "text": {
+            "en": "Water and food for the whole day. Do not count on the venue selling any."
+          }
+        },
+        {
+          "text": {
+            "en": "A soft hair band if your hair is long. Leave jewellery at home."
+          }
+        },
+        {
+          "text": {
+            "en": "Any medication you may need, and something to do while you wait."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "When you arrive"
+      },
+      "prose": {
+        "en": "Arrive before the time on the information sheet. The order varies between events, and these are the usual steps."
+      },
+      "steps": {
+        "en": [
+          "Find your coach, or the person who is looking after you.",
+          "Sign in at the desk and ask where the weigh-in is.",
+          "Go to the weigh-in before it closes. Ask an official what you should wear on the scale. A parent or carer can ask whether they may go in with a child.",
+          "Have your judogi checked, if the event does this. A sleeve or trouser leg that is too short may mean borrowing another.",
+          "Eat and drink.",
+          "Warm up when your group is called to do so, or when your coach says.",
+          "Find out which mat you are on, and stay where you can hear your name."
+        ]
+      }
+    },
+    {
+      "heading": {
+        "en": "How the day runs"
+      },
+      "prose": {
+        "en": "Most of the day is waiting. Judoka are put in groups by age, weight and sometimes grade. In a pool, everyone in a small group meets everyone else, so losing the first contest does not end your day. In a knockout, a loss may end it or may lead to another round. Ask at the desk which one you are in and how many contests to expect. Times slip, so check the mat and not the clock, and tell your coach before you leave the hall."
+      }
+    },
+    {
+      "heading": {
+        "en": "What happens in a contest"
+      },
+      "prose": {
+        "en": "The referee speaks in Japanese and controls everything that happens on the mat. If you forget what to do, stand still and listen to the referee. At an IJF event a contest is four minutes; contests for children are often shorter."
+      },
+      "steps": {
+        "en": [
+          "Wait at the edge of the mat until the referee calls you on. You and your opponent walk on together.",
+          "Stop at your mark. Bow if that is how you have been taught. Do not shake hands before the start.",
+          "At hajime, start.",
+          "At matte, stop at once, go back to your mark and straighten your judogi. The clock is stopped.",
+          "To submit, tap twice or more with a hand or a foot, or say maitta. Tap early. The contest ends and nobody is hurt.",
+          "If something hurts or you feel unwell, tell the referee.",
+          "At sore-made the contest is over. Go back to your mark and straighten your judogi.",
+          "Wait for the referee to show the result. Step back, bow, and walk off by the side of the mat with your belt still tied."
+        ]
+      }
+    },
+    {
+      "heading": {
+        "en": "Winning and losing"
+      },
+      "prose": {
+        "en": "Somebody loses every contest, and in a first competition it may be you, perhaps in a few seconds. Thank your opponent either way. Good things to aim for are walking on, attacking with a throw you know, and carrying on after matte. Afterwards, tell your coach one thing that worked and one thing to practise."
+      }
+    },
+    {
+      "heading": {
+        "en": "If your coach cannot be there"
+      },
+      "prose": {
+        "en": "Sort this out before the day. Some events require a coach with each judoka and some do not."
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Ask your club whether another of its coaches is going, or whether a coach from a club you know will look after you."
+          }
+        },
+        {
+          "text": {
+            "en": "If nobody can, ask the organiser before you travel whether you may compete without a coach."
+          }
+        },
+        {
+          "text": {
+            "en": "Ask who may sit in the coach's chair. Many federations allow only qualified or registered coaches, so a parent may not be able to."
+          }
+        },
+        {
+          "text": {
+            "en": "On the day, tell the desk that you have no coach with you. Ask an official to show you the warm-up area, your mat and where to wait."
+          }
+        },
+        {
+          "text": {
+            "en": "A child needs an adult who is responsible for them all day, whoever is coaching. Agree who that is before you travel."
+          }
+        },
+        {
+          "text": {
+            "en": "You can compete with an empty chair. The referee's words are the only instructions you have to follow."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "For the family watching"
+      },
+      "checklist": [
+        {
+          "text": {
+            "en": "Stay in the spectators' area. Only the judoka, coaches and officials go to the edge of the mat."
+          }
+        },
+        {
+          "text": {
+            "en": "Encourage, and leave the instructions to the coach. Two voices saying different things are hard to follow."
+          }
+        },
+        {
+          "text": {
+            "en": "Ask about the rules on photographs and filming before you take any. Other people's children are on the mat."
+          }
+        },
+        {
+          "text": {
+            "en": "Take a question about a decision to your coach, not to the referee."
+          }
+        },
+        {
+          "text": {
+            "en": "Find out who the welfare or safeguarding officer is, and go to them or to the event desk with any worry about a child."
+          }
+        },
+        {
+          "text": {
+            "en": "If a judoka is hurt, wait to be called onto the mat. The referee calls for the first aiders."
+          }
+        },
+        {
+          "text": {
+            "en": "Afterwards, ask whether they enjoyed it before you ask about the result."
+          }
+        }
+      ]
+    }
+  ]
+}
